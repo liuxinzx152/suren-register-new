@@ -3,6 +3,7 @@
 import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 
+export const runtime = 'edge';
 export default function RecordPage() {
   const router = useRouter();
 
